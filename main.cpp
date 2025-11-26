@@ -16,7 +16,7 @@ void quick(const string& name) {
     osyncstream(cout) << name << endl;
 }
 
-int main() {
+void work() {
     auto start = chrono::steady_clock::now();
 
     promise<void> pA1, pA2, pB2;
@@ -60,6 +60,9 @@ int main() {
 
     osyncstream(cout) << "Time: " << sec << " seconds" << endl;
     osyncstream(cout) << "Work is done!" << endl;
+}
 
+int main() {
+    work();
     return 0;
 }
